@@ -2,6 +2,8 @@
 
 import os
 
+from anthropic import Anthropic
+
 ALLOWED_MODEL = "claude-haiku-5-5"
 
 
@@ -14,3 +16,11 @@ def get_model() -> str:
             f"but only {ALLOWED_MODEL!r} is allowed."
         )
     return model
+
+
+def get_client() -> Anthropic:
+    """Return an API client that uses the key of this project."""
+    api_key = os.environ.get("QUOTE_CHECKER_API_KEY")
+    if not api_key:
+        raise SystemExit("Error: QUOTE_CHECKER_API_KEY is not set.")
+    return Anthropic(api_key=api_key)
