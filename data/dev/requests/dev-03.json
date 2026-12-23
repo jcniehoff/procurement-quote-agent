@@ -1,0 +1,33 @@
+{
+  "request_id": "PR-dev-03",
+  "currency": "EUR",
+  "lines": [
+    {
+      "line_id": "L1",
+      "article_no": "NT-20340",
+      "description": "Sicherungsmutter M10",
+      "quantity": "2300",
+      "unit": "Stück",
+      "expected_unit_price": "0.118",
+      "needed_by": "2027-02-11"
+    },
+    {
+      "line_id": "L2",
+      "article_no": "NT-40215",
+      "description": "Näherungsschalter induktiv M12",
+      "quantity": "80",
+      "unit": "Stück",
+      "expected_unit_price": "23.50",
+      "needed_by": "2027-03-05"
+    },
+    {
+      "line_id": "L3",
+      "article_no": "NT-40330",
+      "description": "Pneumatikzylinder 32x100",
+      "quantity": "100",
+      "unit": "Stück",
+      "expected_unit_price": "46.00",
+      "needed_by": "2027-02-01"
+    }
+  ]
+}

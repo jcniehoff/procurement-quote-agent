@@ -1,0 +1,51 @@
+{
+  "request_id": "PR-test-10",
+  "currency": "EUR",
+  "lines": [
+    {
+      "line_id": "L1",
+      "article_no": "NT-20340",
+      "description": "Sicherungsmutter M10",
+      "quantity": "1800",
+      "unit": "Stück",
+      "expected_unit_price": "0.118",
+      "needed_by": "2027-03-11"
+    },
+    {
+      "line_id": "L2",
+      "article_no": "NT-40330",
+      "description": "Pneumatikzylinder 32x100",
+      "quantity": "110",
+      "unit": "Stück",
+      "expected_unit_price": "46.00",
+      "needed_by": "2027-03-08"
+    },
+    {
+      "line_id": "L3",
+      "article_no": "NT-20450",
+      "description": "Kabelbinder 200 mm schwarz",
+      "quantity": "1600",
+      "unit": "Stück",
+      "expected_unit_price": "0.045",
+      "needed_by": "2027-02-06"
+    },
+    {
+      "line_id": "L4",
+      "article_no": "NT-50110",
+      "description": "Schutzhandschuhe Größe 9",
+      "quantity": "210",
+      "unit": "Paar",
+      "expected_unit_price": "3.20",
+      "needed_by": "2027-03-09"
+    },
+    {
+      "line_id": "L5",
+      "article_no": "NT-50220",
+      "description": "Mehrzweckfett Kartusche 400 g",
+      "quantity": "60",
+      "unit": "Stück",
+      "expected_unit_price": "7.30",
+      "needed_by": "2027-02-05"
+    }
+  ]
+}

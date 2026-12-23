@@ -1,0 +1,42 @@
+{
+  "request_id": "PR-test-08",
+  "currency": "EUR",
+  "lines": [
+    {
+      "line_id": "L1",
+      "article_no": "NT-20115",
+      "description": "Sechskantschraube M8x60 verzinkt",
+      "quantity": "2200",
+      "unit": "Stück",
+      "expected_unit_price": "0.189",
+      "needed_by": "2027-02-24"
+    },
+    {
+      "line_id": "L2",
+      "article_no": "NT-30120",
+      "description": "Keilriemen SPA 1250",
+      "quantity": "120",
+      "unit": "Stück",
+      "expected_unit_price": "12.40",
+      "needed_by": "2027-02-24"
+    },
+    {
+      "line_id": "L3",
+      "article_no": "NT-50220",
+      "description": "Mehrzweckfett Kartusche 400 g",
+      "quantity": "120",
+      "unit": "Stück",
+      "expected_unit_price": "7.30",
+      "needed_by": "2027-02-02"
+    },
+    {
+      "line_id": "L4",
+      "article_no": "NT-20450",
+      "description": "Kabelbinder 200 mm schwarz",
+      "quantity": "3000",
+      "unit": "Stück",
+      "expected_unit_price": "0.045",
+      "needed_by": "2027-02-27"
+    }
+  ]
+}

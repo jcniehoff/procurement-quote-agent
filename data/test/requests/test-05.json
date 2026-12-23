@@ -1,0 +1,51 @@
+{
+  "request_id": "PR-test-05",
+  "currency": "EUR",
+  "lines": [
+    {
+      "line_id": "L1",
+      "article_no": "NT-40330",
+      "description": "Pneumatikzylinder 32x100",
+      "quantity": "280",
+      "unit": "Stück",
+      "expected_unit_price": "46.00",
+      "needed_by": "2027-02-09"
+    },
+    {
+      "line_id": "L2",
+      "article_no": "NT-20115",
+      "description": "Sechskantschraube M8x60 verzinkt",
+      "quantity": "1900",
+      "unit": "Stück",
+      "expected_unit_price": "0.189",
+      "needed_by": "2027-03-10"
+    },
+    {
+      "line_id": "L3",
+      "article_no": "NT-10204",
+      "description": "Rillenkugellager 6204 2RS",
+      "quantity": "270",
+      "unit": "Stück",
+      "expected_unit_price": "4.80",
+      "needed_by": "2027-02-26"
+    },
+    {
+      "line_id": "L4",
+      "article_no": "NT-20340",
+      "description": "Sicherungsmutter M10",
+      "quantity": "1800",
+      "unit": "Stück",
+      "expected_unit_price": "0.118",
+      "needed_by": "2027-03-05"
+    },
+    {
+      "line_id": "L5",
+      "article_no": "NT-30410",
+      "description": "Hydraulikschlauch DN12",
+      "quantity": "130",
+      "unit": "Meter",
+      "expected_unit_price": "8.90",
+      "needed_by": "2027-02-10"
+    }
+  ]
+}

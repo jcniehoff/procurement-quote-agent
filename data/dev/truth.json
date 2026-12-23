@@ -1,0 +1,51 @@
+{
+  "dev-01": [
+    {
+      "type": "DELIVERY_LATE",
+      "line_id": "L1",
+      "position": null
+    },
+    {
+      "type": "MISSING_ITEM",
+      "line_id": "L2",
+      "position": null
+    }
+  ],
+  "dev-02": [
+    {
+      "type": "QUANTITY_DIFFERENT",
+      "line_id": "L4",
+      "position": null
+    },
+    {
+      "type": "EXTRA_COST",
+      "line_id": null,
+      "position": null
+    }
+  ],
+  "dev-03": [],
+  "dev-04": [
+    {
+      "type": "MISSING_INFO",
+      "line_id": "L1",
+      "position": null
+    },
+    {
+      "type": "UNREQUESTED_ITEM",
+      "line_id": null,
+      "position": 30
+    }
+  ],
+  "dev-05": [
+    {
+      "type": "PRICE_HIGHER",
+      "line_id": "L2",
+      "position": null
+    },
+    {
+      "type": "TOTAL_MISMATCH",
+      "line_id": null,
+      "position": null
+    }
+  ]
+}

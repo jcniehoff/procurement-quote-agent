@@ -1,0 +1,51 @@
+{
+  "request_id": "PR-dev-04",
+  "currency": "EUR",
+  "lines": [
+    {
+      "line_id": "L1",
+      "article_no": "NT-30120",
+      "description": "Keilriemen SPA 1250",
+      "quantity": "300",
+      "unit": "Stück",
+      "expected_unit_price": "12.40",
+      "needed_by": "2027-02-24"
+    },
+    {
+      "line_id": "L2",
+      "article_no": "NT-50110",
+      "description": "Schutzhandschuhe Größe 9",
+      "quantity": "210",
+      "unit": "Paar",
+      "expected_unit_price": "3.20",
+      "needed_by": "2027-03-08"
+    },
+    {
+      "line_id": "L3",
+      "article_no": "NT-20230",
+      "description": "Unterlegscheibe M8 Edelstahl",
+      "quantity": "900",
+      "unit": "Stück",
+      "expected_unit_price": "0.062",
+      "needed_by": "2027-03-05"
+    },
+    {
+      "line_id": "L4",
+      "article_no": "NT-40215",
+      "description": "Näherungsschalter induktiv M12",
+      "quantity": "160",
+      "unit": "Stück",
+      "expected_unit_price": "23.50",
+      "needed_by": "2027-03-04"
+    },
+    {
+      "line_id": "L5",
+      "article_no": "NT-20110",
+      "description": "Sechskantschraube M8x40 verzinkt",
+      "quantity": "2900",
+      "unit": "Stück",
+      "expected_unit_price": "0.145",
+      "needed_by": "2027-02-23"
+    }
+  ]
+}

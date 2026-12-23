@@ -1,0 +1,42 @@
+{
+  "request_id": "PR-test-04",
+  "currency": "EUR",
+  "lines": [
+    {
+      "line_id": "L1",
+      "article_no": "NT-10205",
+      "description": "Rillenkugellager 6205 2RS",
+      "quantity": "150",
+      "unit": "Stück",
+      "expected_unit_price": "5.60",
+      "needed_by": "2027-03-10"
+    },
+    {
+      "line_id": "L2",
+      "article_no": "NT-20230",
+      "description": "Unterlegscheibe M8 Edelstahl",
+      "quantity": "400",
+      "unit": "Stück",
+      "expected_unit_price": "0.062",
+      "needed_by": "2027-02-16"
+    },
+    {
+      "line_id": "L3",
+      "article_no": "NT-50110",
+      "description": "Schutzhandschuhe Größe 9",
+      "quantity": "70",
+      "unit": "Paar",
+      "expected_unit_price": "3.20",
+      "needed_by": "2027-02-03"
+    },
+    {
+      "line_id": "L4",
+      "article_no": "NT-30120",
+      "description": "Keilriemen SPA 1250",
+      "quantity": "30",
+      "unit": "Stück",
+      "expected_unit_price": "12.40",
+      "needed_by": "2027-02-23"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "request_id": "PR-test-06",
+  "currency": "EUR",
+  "lines": [
+    {
+      "line_id": "L1",
+      "article_no": "NT-20450",
+      "description": "Kabelbinder 200 mm schwarz",
+      "quantity": "500",
+      "unit": "Stück",
+      "expected_unit_price": "0.045",
+      "needed_by": "2027-02-17"
+    },
+    {
+      "line_id": "L2",
+      "article_no": "NT-30410",
+      "description": "Hydraulikschlauch DN12",
+      "quantity": "50",
+      "unit": "Meter",
+      "expected_unit_price": "8.90",
+      "needed_by": "2027-03-10"
+    },
+    {
+      "line_id": "L3",
+      "article_no": "NT-10205",
+      "description": "Rillenkugellager 6205 2RS",
+      "quantity": "100",
+      "unit": "Stück",
+      "expected_unit_price": "5.60",
+      "needed_by": "2027-03-12"
+    }
+  ]
+}

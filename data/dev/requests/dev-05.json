@@ -1,0 +1,42 @@
+{
+  "request_id": "PR-dev-05",
+  "currency": "EUR",
+  "lines": [
+    {
+      "line_id": "L1",
+      "article_no": "NT-50110",
+      "description": "Schutzhandschuhe Größe 9",
+      "quantity": "280",
+      "unit": "Paar",
+      "expected_unit_price": "3.20",
+      "needed_by": "2027-03-12"
+    },
+    {
+      "line_id": "L2",
+      "article_no": "NT-20110",
+      "description": "Sechskantschraube M8x40 verzinkt",
+      "quantity": "800",
+      "unit": "Stück",
+      "expected_unit_price": "0.145",
+      "needed_by": "2027-02-23"
+    },
+    {
+      "line_id": "L3",
+      "article_no": "NT-30120",
+      "description": "Keilriemen SPA 1250",
+      "quantity": "120",
+      "unit": "Stück",
+      "expected_unit_price": "12.40",
+      "needed_by": "2027-02-05"
+    },
+    {
+      "line_id": "L4",
+      "article_no": "NT-10204",
+      "description": "Rillenkugellager 6204 2RS",
+      "quantity": "80",
+      "unit": "Stück",
+      "expected_unit_price": "4.80",
+      "needed_by": "2027-02-11"
+    }
+  ]
+}

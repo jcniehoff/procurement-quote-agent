@@ -1,0 +1,42 @@
+{
+  "request_id": "PR-dev-02",
+  "currency": "EUR",
+  "lines": [
+    {
+      "line_id": "L1",
+      "article_no": "NT-10205",
+      "description": "Rillenkugellager 6205 2RS",
+      "quantity": "120",
+      "unit": "Stück",
+      "expected_unit_price": "5.60",
+      "needed_by": "2027-02-19"
+    },
+    {
+      "line_id": "L2",
+      "article_no": "NT-20115",
+      "description": "Sechskantschraube M8x60 verzinkt",
+      "quantity": "2100",
+      "unit": "Stück",
+      "expected_unit_price": "0.189",
+      "needed_by": "2027-03-04"
+    },
+    {
+      "line_id": "L3",
+      "article_no": "NT-40330",
+      "description": "Pneumatikzylinder 32x100",
+      "quantity": "300",
+      "unit": "Stück",
+      "expected_unit_price": "46.00",
+      "needed_by": "2027-03-05"
+    },
+    {
+      "line_id": "L4",
+      "article_no": "NT-30120",
+      "description": "Keilriemen SPA 1250",
+      "quantity": "150",
+      "unit": "Stück",
+      "expected_unit_price": "12.40",
+      "needed_by": "2027-03-10"
+    }
+  ]
+}

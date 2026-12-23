@@ -1,0 +1,33 @@
+{
+  "request_id": "PR-test-01",
+  "currency": "EUR",
+  "lines": [
+    {
+      "line_id": "L1",
+      "article_no": "NT-10205",
+      "description": "Rillenkugellager 6205 2RS",
+      "quantity": "70",
+      "unit": "Stück",
+      "expected_unit_price": "5.60",
+      "needed_by": "2027-03-05"
+    },
+    {
+      "line_id": "L2",
+      "article_no": "NT-20115",
+      "description": "Sechskantschraube M8x60 verzinkt",
+      "quantity": "1900",
+      "unit": "Stück",
+      "expected_unit_price": "0.189",
+      "needed_by": "2027-02-24"
+    },
+    {
+      "line_id": "L3",
+      "article_no": "NT-10204",
+      "description": "Rillenkugellager 6204 2RS",
+      "quantity": "190",
+      "unit": "Stück",
+      "expected_unit_price": "4.80",
+      "needed_by": "2027-03-08"
+    }
+  ]
+}
