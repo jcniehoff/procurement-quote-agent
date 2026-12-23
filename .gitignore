@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Cached API answers and decisions
+out/
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Local Claude Code settings
+.claude/settings.local.json
