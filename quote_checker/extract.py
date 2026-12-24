@@ -3,20 +3,15 @@
 Run with: python -m quote_checker.extract <quote.pdf> [<quote.pdf> ...]
 """
 
-import hashlib
-import json
 import sys
 from pathlib import Path
 
 import pdfplumber
-from pydantic import ValidationError
 from rich.console import Console
 from rich.table import Table
 
-from quote_checker.config import get_client, get_model
+from quote_checker.llm import LLMError, ask_llm
 from quote_checker.models import Quote
-
-CACHE_DIR = Path("out/extracted")
 
 SYSTEM_PROMPT = """\
 You copy data from a supplier quote into a fixed schema.
@@ -45,7 +40,7 @@ Fields:
 
 
 class ExtractionError(Exception):
-    """The quote could not be read reliably."""
+    """The PDF contains no readable text."""
 
 
 def read_pdf_text(path: Path) -> str:
@@ -56,41 +51,9 @@ def read_pdf_text(path: Path) -> str:
     return text
 
 
-def ask_llm(text: str) -> Quote:
-    try:
-        response = get_client().messages.parse(
-            model=get_model(),
-            max_tokens=8000,
-            system=SYSTEM_PROMPT,
-            messages=[{"role": "user", "content": f"<document>\n{text}\n</document>"}],
-            output_format=Quote,
-        )
-    except ValidationError as error:
-        raise ExtractionError(f"The answer does not fit the schema: {error}") from error
-    if response.stop_reason != "end_turn" or response.parsed_output is None:
-        raise ExtractionError(f"No usable answer, stop reason: {response.stop_reason}")
-    usage = response.usage
-    print(f"API call: {usage.input_tokens} input tokens, {usage.output_tokens} output tokens")
-    return response.parsed_output
-
-
-def cache_path(text: str) -> Path:
-    """The name depends on everything that affects the answer, so old answers are never reused."""
-    schema = json.dumps(Quote.model_json_schema(), sort_keys=True)
-    key = "\n".join([get_model(), SYSTEM_PROMPT, schema, text])
-    return CACHE_DIR / f"{hashlib.sha256(key.encode()).hexdigest()[:16]}.json"
-
-
 def extract_quote(path: Path) -> Quote:
     text = read_pdf_text(path)
-    cached = cache_path(text)
-    if cached.exists():
-        print("Answer from cache, no API call")
-        return Quote.model_validate_json(cached.read_text(encoding="utf-8"))
-    quote = ask_llm(text)
-    cached.parent.mkdir(parents=True, exist_ok=True)
-    cached.write_text(quote.model_dump_json(indent=2), encoding="utf-8")
-    return quote
+    return ask_llm(SYSTEM_PROMPT, f"<document>\n{text}\n</document>", Quote)
 
 
 def show_quote(quote: Quote) -> None:
@@ -113,7 +76,7 @@ def main() -> None:
         print(f"\n{name}")
         try:
             show_quote(extract_quote(Path(name)))
-        except ExtractionError as error:
+        except (ExtractionError, LLMError) as error:
             print(f"Error: {error}")
 
 
