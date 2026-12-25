@@ -133,7 +133,7 @@ def check_extra_costs(quote: Quote) -> list[Deviation]:
     return [
         Deviation(
             type=DeviationType.EXTRA_COST, line_id=None, position=None, expected=None,
-            found=str(cost.amount), message=f"Extra cost: {cost.description}",
+            found=f"{cost.amount:.2f}", message=f"Extra cost: {cost.description}",
         )
         for cost in quote.extra_costs if cost.amount > 0
     ]
