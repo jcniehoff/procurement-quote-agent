@@ -1,0 +1,18 @@
+[
+  {"supplier": "Exempla Antriebstechnik GmbH", "article_no": "NT-40330", "unit_price": "47.10", "available_from": "2027-01-25", "minimum_quantity": 10},
+  {"supplier": "Fictional Parts Ltd.", "article_no": "NT-40330", "unit_price": "46.10", "available_from": "2027-02-10", "minimum_quantity": 50},
+  {"supplier": "Exempla Antriebstechnik GmbH", "article_no": "NT-30120", "unit_price": "12.60", "available_from": "2027-02-01", "minimum_quantity": 10},
+  {"supplier": "Musterteile Direkt GmbH", "article_no": "NT-30120", "unit_price": "12.45", "available_from": "2027-02-22", "minimum_quantity": 100},
+  {"supplier": "Musterteile Direkt GmbH", "article_no": "NT-20110", "unit_price": "0.149", "available_from": "2027-01-18", "minimum_quantity": 500},
+  {"supplier": "Fictional Parts Ltd.", "article_no": "NT-20110", "unit_price": "0.147", "available_from": "2027-01-28", "minimum_quantity": 100},
+  {"supplier": "Musterteile Direkt GmbH", "article_no": "NT-20115", "unit_price": "0.192", "available_from": "2027-01-18", "minimum_quantity": 500},
+  {"supplier": "Musterteile Direkt GmbH", "article_no": "NT-20230", "unit_price": "0.063", "available_from": "2027-01-18", "minimum_quantity": 500},
+  {"supplier": "Musterteile Direkt GmbH", "article_no": "NT-20340", "unit_price": "0.119", "available_from": "2027-01-18", "minimum_quantity": 500},
+  {"supplier": "Musterteile Direkt GmbH", "article_no": "NT-20450", "unit_price": "0.046", "available_from": "2027-01-18", "minimum_quantity": 100},
+  {"supplier": "Exempla Antriebstechnik GmbH", "article_no": "NT-10204", "unit_price": "4.90", "available_from": "2027-01-25", "minimum_quantity": 10},
+  {"supplier": "Exempla Antriebstechnik GmbH", "article_no": "NT-10205", "unit_price": "5.70", "available_from": "2027-01-25", "minimum_quantity": 10},
+  {"supplier": "Musterteile Direkt GmbH", "article_no": "NT-30410", "unit_price": "9.05", "available_from": "2027-02-08", "minimum_quantity": 50},
+  {"supplier": "Musterteile Direkt GmbH", "article_no": "NT-40215", "unit_price": "24.10", "available_from": "2027-02-01", "minimum_quantity": 10},
+  {"supplier": "Musterteile Direkt GmbH", "article_no": "NT-50110", "unit_price": "3.25", "available_from": "2027-01-20", "minimum_quantity": 50},
+  {"supplier": "Musterteile Direkt GmbH", "article_no": "NT-50220", "unit_price": "7.45", "available_from": "2027-01-20", "minimum_quantity": 20}
+]

@@ -5,6 +5,7 @@ import os
 from anthropic import Anthropic
 
 ALLOWED_MODEL = "claude-haiku-5-5"
+REVIEW_MODEL = "claude-sonnet-5-6"  # only for proofreading the mail drafts of the agent
 
 
 def get_model() -> str:

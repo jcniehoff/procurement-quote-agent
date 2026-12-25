@@ -1,0 +1,21 @@
+[
+  {"supplier": "Beispiel Industriebedarf GmbH", "article_no": "NT-40330", "quantity": 80, "unit_price": "45.50", "promised": "2026-04-10", "delivered": "2026-04-21", "extra_costs": "0.00"},
+  {"supplier": "Beispiel Industriebedarf GmbH", "article_no": "NT-40330", "quantity": 100, "unit_price": "45.80", "promised": "2026-09-04", "delivered": "2026-09-15", "extra_costs": "0.00"},
+  {"supplier": "Fictional Parts Ltd.", "article_no": "NT-40330", "quantity": 60, "unit_price": "46.20", "promised": "2026-06-12", "delivered": "2026-06-11", "extra_costs": "0.00"},
+  {"supplier": "Technikhandel Mustermann e.K.", "article_no": "NT-30120", "quantity": 150, "unit_price": "12.30", "promised": "2026-05-08", "delivered": "2026-05-08", "extra_costs": "0.00"},
+  {"supplier": "Technikhandel Mustermann e.K.", "article_no": "NT-30120", "quantity": 120, "unit_price": "12.35", "promised": "2026-10-02", "delivered": "2026-10-01", "extra_costs": "0.00"},
+  {"supplier": "Beispiel Industriebedarf GmbH", "article_no": "NT-30120", "quantity": 200, "unit_price": "12.50", "promised": "2026-07-17", "delivered": "2026-07-20", "extra_costs": "0.00"},
+  {"supplier": "Technikhandel Mustermann e.K.", "article_no": "NT-20110", "quantity": 1000, "unit_price": "0.144", "promised": "2026-03-20", "delivered": "2026-03-19", "extra_costs": "0.00"},
+  {"supplier": "Technikhandel Mustermann e.K.", "article_no": "NT-20110", "quantity": 2000, "unit_price": "0.1455", "promised": "2026-08-28", "delivered": "2026-08-28", "extra_costs": "0.00"},
+  {"supplier": "Beispiel Industriebedarf GmbH", "article_no": "NT-20110", "quantity": 3000, "unit_price": "0.143", "promised": "2026-11-06", "delivered": "2026-11-06", "extra_costs": "0.00"},
+  {"supplier": "Technikhandel Mustermann e.K.", "article_no": "NT-20115", "quantity": 1500, "unit_price": "0.187", "promised": "2026-06-05", "delivered": "2026-06-05", "extra_costs": "0.00"},
+  {"supplier": "Fictional Parts Ltd.", "article_no": "NT-20230", "quantity": 2000, "unit_price": "0.061", "promised": "2026-05-22", "delivered": "2026-05-20", "extra_costs": "0.00"},
+  {"supplier": "Beispiel Industriebedarf GmbH", "article_no": "NT-20340", "quantity": 800, "unit_price": "0.117", "promised": "2026-04-24", "delivered": "2026-04-24", "extra_costs": "0.00"},
+  {"supplier": "Fictional Parts Ltd.", "article_no": "NT-20450", "quantity": 1000, "unit_price": "0.0448", "promised": "2026-09-18", "delivered": "2026-09-18", "extra_costs": "0.00"},
+  {"supplier": "Beispiel Industriebedarf GmbH", "article_no": "NT-10204", "quantity": 300, "unit_price": "4.75", "promised": "2026-07-03", "delivered": "2026-07-03", "extra_costs": "0.00"},
+  {"supplier": "Technikhandel Mustermann e.K.", "article_no": "NT-10205", "quantity": 150, "unit_price": "5.55", "promised": "2026-10-16", "delivered": "2026-10-15", "extra_costs": "0.00"},
+  {"supplier": "Beispiel Industriebedarf GmbH", "article_no": "NT-30410", "quantity": 180, "unit_price": "8.80", "promised": "2026-08-14", "delivered": "2026-08-17", "extra_costs": "0.00"},
+  {"supplier": "Fictional Parts Ltd.", "article_no": "NT-40215", "quantity": 90, "unit_price": "23.40", "promised": "2026-05-15", "delivered": "2026-05-15", "extra_costs": "0.00"},
+  {"supplier": "Beispiel Industriebedarf GmbH", "article_no": "NT-50110", "quantity": 200, "unit_price": "3.15", "promised": "2026-06-26", "delivered": "2026-06-26", "extra_costs": "0.00"},
+  {"supplier": "Technikhandel Mustermann e.K.", "article_no": "NT-50220", "quantity": 60, "unit_price": "7.25", "promised": "2026-09-25", "delivered": "2026-09-25", "extra_costs": "12.50"}
+]
